@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/actions/workflows/ci.yml/badge.svg)](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix)](https://github.com/juanmacasado/OnePlus-12-YAAP-FOD-Color-Fix/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
 A minimal, zero-daemon KernelSU/Magisk module that fixes the display color
 regression triggered by the optical fingerprint-on-display (FOD) sequence on
@@ -153,6 +153,6 @@ project.
 
 ## License
 
-[MIT](LICENSE) © 2026 Juanma Casado. This repository contains only original
+Copyright (C) 2026 Juanma Casado. Licensed under the [GNU General Public License v3.0 or later](LICENSE). This repository contains only original
 work — no proprietary OnePlus/OPlus binaries, firmware images, or
 configuration files are redistributed.

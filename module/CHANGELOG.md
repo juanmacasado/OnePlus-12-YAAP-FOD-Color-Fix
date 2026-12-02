@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- License changed from MIT to GPL-3.0-or-later.
+
 ## v1.0.3 — 2026-07-15
 
 - Made the build byte-for-byte reproducible across machines: the flashable ZIP
