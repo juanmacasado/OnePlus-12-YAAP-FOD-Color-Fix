@@ -153,6 +153,6 @@ project.
 
 ## License
 
-Copyright (C) 2026 Juanma Casado. Licensed under the [GNU General Public License v3.0 or later](LICENSE). This repository contains only original
+Copyright (C) 2026 juanmacasado. Licensed under the [GNU General Public License v3.0 or later](LICENSE). This repository contains only original
 work — no proprietary OnePlus/OPlus binaries, firmware images, or
 configuration files are redistributed.
